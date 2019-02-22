@@ -1,6 +1,12 @@
 ## Tirsdag 19/2
 ### Hvad er opnået idag?
-*mangler*
+Der er blevet lavet Belbin test m. følgende resultater:
+
+
+| Ahmad  | Christoffer  | Frederik    | Jacob | Mathias |
+|---|---|---|---|---|
+| | Formidler, Kontaktskaber, Organisator | Specialist, Idemand, Opstarter | Formidler, Kontaktskaber, Idemand | Formidler, Kontaktskaber, Analysator |
+
 
 ## Fredag 22/2
 ### Hvad er opnået idag?
