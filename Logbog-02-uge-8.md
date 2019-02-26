@@ -15,6 +15,8 @@ Der er blevet lavet Belbin test m. følgende resultater:
 | | Formidler, Kontaktskaber, Organisator | Specialist, Idemand, Opstarter | Formidler, Kontaktskaber, Idemand | Formidler, Kontaktskaber, Analysator |
 
 
+Jan er droppet ud...
+
 ## Fredag 22/2
 ### Hvad er opnået idag?
 Projektforslaget er blevet færdigskrevet samt afleveret via blackboard* 
