@@ -1,1 +1,1 @@
-Welcome to the gruppe05 wiki!
+Logbog til Gruppe 05's semesterprojekt.
